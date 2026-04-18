@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #814ad3; /* Lavender/Purple - All Cancers Awareness */
+  --color-secondary: #f3e8ff; /* Soft Lavender */
+  --color-accent: #fb923c; /* Hopeful Orange - World Cancer Day accent */
+  --color-text-dark: #2c3e50;
+  --color-text-light: #7f8c8d;
+  --color-warm-bg: #fafafa;
+  --color-border-theme: #e9e5f3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-warm-bg);
+    color: var(--color-text-dark);
+  }
+}
